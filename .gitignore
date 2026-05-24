@@ -1,0 +1,13 @@
+target/
+*.class
+.idea/
+*.iml
+.eclipse/
+target/screenshots/
+target/extent-reports/
+target/allure-results/
+src/main/resources/local.properties
+src/main/resources/test-users.properties
+.DS_Store
+Thumbs.db
+*.log

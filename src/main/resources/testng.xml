@@ -1,0 +1,42 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Salesforce Test Suite" parallel="methods" thread-count="3" verbose="1">
+
+    <listeners>
+        <listener class-name="com.sfframework.utils.TestListener"/>
+    </listeners>
+
+    <test name="SF Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.sfframework.tests"/>
+        </packages>
+    </test>
+
+    <test name="SF Regression Tests">
+        <groups>
+            <run>
+                <include name="regression"/>
+                <exclude name="wip"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.sfframework.tests"/>
+        </packages>
+    </test>
+
+    <test name="SF API Tests">
+        <groups>
+            <run>
+                <include name="api"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.sfframework.tests"/>
+        </packages>
+    </test>
+
+</suite>
